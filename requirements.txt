@@ -1,1 +1,4 @@
 cowsay
+numpy
+pandas
+requests

@@ -1,0 +1,8 @@
+MAZE Bank — Daily Transaction Report
+========================================
+Account : Priya Sharma  (10042837)
+Date    : 2026-06-13
+
+Txn 1: +$1,200.00  Salary credit
+Txn 2:    -$45.50  Swiggy order
+Txn 3:   -$980.00  Rent

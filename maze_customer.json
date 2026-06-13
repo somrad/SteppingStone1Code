@@ -1,0 +1,11 @@
+{
+    "name": "Priya Sharma",
+    "account_no": 10042837,
+    "balance": 12930.5,
+    "is_active": true,
+    "transactions": [
+        1200.0,
+        -45.5,
+        -980.0
+    ]
+}
